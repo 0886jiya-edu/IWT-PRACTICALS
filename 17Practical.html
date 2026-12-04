@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animation Website</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#f4f4f4;
+    text-align:center;
+}
+/* Header Animation */
+header{
+    background:#007bff;
+    color:white;
+    padding:20px;
+    animation: slideDown 2s ease;
+}
+/* Cards Container */
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:30px;
+}
+/* Card Design */
+.card{
+    width:280px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+    transition:transform 0.5s, box-shadow 0.5s;
+}
+/* Transform + Transition */
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+    box-shadow:0 8px 15px rgba(0,0,0,0.3);
+}
+.card img{
+    width:100%;
+    height:180px;
+    transition:transform 0.5s;
+}
+/* Image Zoom Effect */
+.card img:hover{
+    transform:scale(1.1);
+}
+.card h3{
+    margin:15px 0;
+}
+.card p{
+    padding:0 15px;
+    color:#666;
+}
+/* Animated Button */
+.btn{
+    margin:15px;
+    padding:10px 20px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    transition:background 0.4s, transform 0.4s;
+}
+.btn:hover{
+    background:#218838;
+    transform:rotate(5deg) scale(1.1);
+}
+/* Keyframe Animation */
+@keyframes slideDown{
+    from{
+        opacity:0;
+        transform:translateY(-100px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* Floating Animation */
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+.logo{
+    font-size:40px;
+    display:inline-block;
+    animation:float 3s infinite;
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">🚀</div>
+    <h1>My Animated Website</h1>
+</header>
+<div class="container">
+    <div class="card">
+        <img src="https://via.placeholder.com/280x180" alt="Web Design">
+        <h3>Web Design</h3>
+        <p>Create modern and responsive websites.</p>
+        <button class="btn">Learn More</button>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/280x180" alt="Graphics">
+        <h3>Graphic Design</h3>
+        <p>Professional logo and banner designs.</p>
+        <button class="btn">Learn More</button>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/280x180" alt="Marketing">
+        <h3>Digital Marketing</h3>
+        <p>Grow your business online effectively.</p>
+        <button class="btn">Learn More</button>
+    </div>
+</div>
+</body>
+</html>

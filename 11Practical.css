@@ -1,0 +1,11 @@
+h2 {
+    color: darkred;
+    font-family: Arial;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 10px;
+    border: none;
+}

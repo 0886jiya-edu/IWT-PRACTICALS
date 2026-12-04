@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Food Menu</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+    body{
+        background:#f4f4f4;
+        padding:20px;
+    }
+    h1{
+        text-align:center;
+        margin-bottom:30px;
+        color:#333;
+    }
+    /* Flexbox Container */
+    .menu{
+        display:flex;
+        flex-wrap:wrap;           /* Wrapping */
+        justify-content:center;   /* Alignment */
+        gap:20px;                 /* Spacing */
+    }
+    /* Food Card */
+    .card{
+        background:white;
+        width:250px;
+        border-radius:10px;
+        overflow:hidden;
+        box-shadow:0 2px 8px rgba(0,0,0,0.2);
+        display:flex;
+        flex-direction:column;    /* Direction */
+        align-items:center;
+        padding:15px;
+    }
+    .card img{
+        width:100%;
+        height:150px;
+        object-fit:cover;
+        border-radius:8px;
+    }
+    .card h3{
+        margin:10px 0;
+        color:#333;
+    }
+    .card p{
+        text-align:center;
+        color:#666;
+        margin-bottom:10px;
+    }
+    .price{
+        font-size:20px;
+        font-weight:bold;
+        color:#e63946;
+        margin-bottom:10px;
+    }
+    button{
+        background:#28a745;
+        color:white;
+        border:none;
+        padding:10px 15px;
+        border-radius:5px;
+        cursor:pointer;
+    }
+    button:hover{
+        background:#218838;
+    }
+    /* Responsive */
+    @media(max-width:768px){
+        .card{
+            width:45%;
+        }
+    }
+    @media(max-width:500px){
+        .card{
+            width:100%;
+        }
+    }
+</style>
+</head>
+<body>
+<h1>Food Menu</h1>
+<div class="menu">
+    <div class="card">
+        <img src="https://via.placeholder.com/250x150" alt="Pizza">
+        <h3>Pizza</h3>
+        <p>Delicious Cheese Pizza</p>
+        <div class="price">₹299</div>
+        <button>Order Now</button>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/250x150" alt="Burger">
+        <h3>Burger</h3>
+        <p>Fresh Veg Burger</p>
+        <div class="price">₹149</div>
+        <button>Order Now</button>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/250x150" alt="Pasta">
+        <h3>Pasta</h3>
+        <p>Creamy White Sauce Pasta</p>
+        <div class="price">₹199</div>
+        <button>Order Now</button>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/250x150" alt="Sandwich">
+        <h3>Sandwich</h3>
+        <p>Healthy Veg Sandwich</p>
+        <div class="price">₹99</div>
+        <button>Order Now</button>
+    </div>
+</div>
+</body>
+</html>

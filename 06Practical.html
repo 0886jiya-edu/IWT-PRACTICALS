@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <h2>Student Registration Portal</h2>
+        <p>Please fill in the form to register as a student.</p>
+        <hr>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+
+            <!-- Personal Information -->
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name" required>
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"
+                       placeholder="Create a password" required>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob">
+                <br><br>
+
+                <label>Gender:</label>
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+                <br><br>
+
+                <label for="phone">Mobile Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter mobile number">
+            </fieldset>
+
+            <br>
+
+            <!-- Academic Information -->
+            <fieldset>
+                <legend>Academic Information</legend>
+
+                <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Select a Course --</option>
+                    <option value="CSE">Computer Science Engineering</option>
+                    <option value="IT">Information Technology</option>
+                    <option value="ECE">Electronics and Communication</option>
+                    <option value="ME">Mechanical Engineering</option>
+                </select>
+                <br><br>
+
+                <label for="year">Select Year:</label>
+                <select id="year" name="year">
+                    <option value="">-- Select Year --</option>
+                    <option value="1">First Year</option>
+                    <option value="2">Second Year</option>
+                    <option value="3">Third Year</option>
+                    <option value="4">Fourth Year</option>
+                </select>
+                <br><br>
+
+                <label>Areas of Interest:</label><br>
+
+                <input type="checkbox" id="coding" name="interest"
+                       value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="sports" name="interest"
+                       value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="art" name="interest"
+                       value="Art">
+                <label for="art">Art and Drawing</label>
+
+                <input type="checkbox" id="music" name="interest"
+                       value="Music">
+                <label for="music">Music</label>
+            </fieldset>
+
+            <br>
+
+            <!-- Additional Information -->
+            <fieldset>
+                <legend>Additional Information</legend>
+
+                <label for="address">Address:</label><br>
+                <textarea id="address" name="address" rows="4" cols="40"
+                          placeholder="Enter your complete address"></textarea>
+                <br><br>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    I confirm that the information provided is correct.
+                </label>
+            </fieldset>
+
+            <br>
+
+            <!-- Form Buttons -->
+            <button type="submit">Register Now</button>
+            <button type="reset">Clear Form</button>
+
+        </form>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Registration Portal</p>
+    </footer>
+
+</body>
+</html>

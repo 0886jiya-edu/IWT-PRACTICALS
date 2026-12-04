@@ -1,0 +1,8 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Program: 
+1. Open a webpage in Google Chrome or Microsoft Edge.
+2. Press F12 (or Ctrl + Shift + I) to open Developer Tools.
+3. Select the Network tab and reload the page.
+4. Select the main document request and open Headers.
+5. Record Request Method, Status Code, Content-Type and inspect Response.
+Example observation: GET request; 200 OK response; Content-Type: text/html. Actual values may differ by website.

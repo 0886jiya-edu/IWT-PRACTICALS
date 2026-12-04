@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive News Portal</title>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        line-height: 1.6;
+    }
+    /* Header using viewport units */
+    header{
+        background: #1e3a8a;
+        color: white;
+        text-align: center;
+        padding: 3vh;
+    }
+    header h1{
+        font-size: 4vw;
+    }
+    .container{
+        display: flex;
+        gap: 1rem;
+        padding: 2rem;
+    }
+    .news-card{
+        flex: 1;
+        background: white;
+        padding: 1rem;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .news-card img{
+        width: 100%;
+        height: auto;
+        border-radius: 5px;
+    }
+    .news-card h2{
+        font-size: 1.5rem;
+        margin: 10px 0;
+    }
+    .news-card p{
+        font-size: 1rem;
+        color: #555;
+    }
+    footer{
+        text-align: center;
+        background: #222;
+        color: white;
+        padding: 1rem;
+        margin-top: 20px;
+    }
+    /* Tablet Breakpoint */
+    @media screen and (max-width: 768px){
+        .container{
+            flex-direction: column;
+        }
+        header h1{
+            font-size: 6vw;
+        }
+        .news-card h2{
+            font-size: 1.3rem;
+        }
+    }
+    /* Mobile Breakpoint */
+    @media screen and (max-width: 480px){
+        header h1{
+            font-size: 8vw;
+        }
+        .container{
+            padding: 1rem;
+        }
+        .news-card{
+            padding: 0.8rem;
+        }
+        .news-card h2{
+            font-size: 1.1rem;
+        }
+        .news-card p{
+            font-size: 0.9rem;
+        }
+    }
+</style>
+</head>
+<body>
+<header>
+    <h1>Daily News Portal</h1>
+</header>
+<div class="container">
+    <div class="news-card">
+        <img src="https://via.placeholder.com/400x200" alt="News">
+        <h2>Technology News</h2>
+        <p>Latest updates from the world of technology and innovation.</p>
+    </div>
+    <div class="news-card">
+        <img src="https://via.placeholder.com/400x200" alt="News">
+        <h2>Sports News</h2>
+        <p>Get the latest scores, highlights, and sports updates.</p>
+    </div>
+    <div class="news-card">
+        <img src="https://via.placeholder.com/400x200" alt="News">
+        <h2>World News</h2>
+        <p>Breaking news and important events from around the globe.</p>
+    </div>
+</div>
+<footer>
+    © 2026 Daily News Portal
+</footer>
+</body>
+</html>
